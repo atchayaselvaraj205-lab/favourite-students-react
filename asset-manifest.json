@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/favourite-students-react/static/css/main.0f6c3e76.css",
+    "main.js": "/favourite-students-react/static/js/main.ce2425c2.js",
+    "index.html": "/favourite-students-react/index.html",
+    "main.0f6c3e76.css.map": "/favourite-students-react/static/css/main.0f6c3e76.css.map",
+    "main.ce2425c2.js.map": "/favourite-students-react/static/js/main.ce2425c2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0f6c3e76.css",
+    "static/js/main.ce2425c2.js"
+  ]
+}
